@@ -11,6 +11,7 @@ For support, please feel free to contact me at https://www.linkedin.com/in/syeda
 
 */
 
+// ttttttttttt
 import Foundation
 struct GetUserPoint : Codable {
 	let userId : String?
