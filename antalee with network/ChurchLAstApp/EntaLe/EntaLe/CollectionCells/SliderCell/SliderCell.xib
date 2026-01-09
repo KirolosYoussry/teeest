@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="SliderCell" customModule="EntaLe" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="245" height="142"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="245" height="142"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jA9-1K-nbx">
+                        <rect key="frame" x="0.0" y="0.0" width="245" height="142"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="bJ4-qf-JHd" customClass="AnimatableImageView">
+                                <rect key="frame" x="2" y="2" width="241" height="138"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="10"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" red="0.96470588235294119" green="0.90980392156862744" blue="0.83921568627450982" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstItem="bJ4-qf-JHd" firstAttribute="top" secondItem="jA9-1K-nbx" secondAttribute="top" constant="2" id="3CW-2Q-q8P"/>
+                            <constraint firstAttribute="bottom" secondItem="bJ4-qf-JHd" secondAttribute="bottom" constant="2" id="GWh-P4-IIU"/>
+                            <constraint firstItem="bJ4-qf-JHd" firstAttribute="leading" secondItem="jA9-1K-nbx" secondAttribute="leading" constant="2" id="gY6-vo-iRH"/>
+                            <constraint firstAttribute="trailing" secondItem="bJ4-qf-JHd" secondAttribute="trailing" constant="2" id="vlK-R2-N9v"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="jA9-1K-nbx" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="7Mi-Iv-N0S"/>
+                <constraint firstItem="jA9-1K-nbx" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="8dq-jX-OsU"/>
+                <constraint firstAttribute="trailing" secondItem="jA9-1K-nbx" secondAttribute="trailing" id="Eq8-mq-qI5"/>
+                <constraint firstAttribute="bottom" secondItem="jA9-1K-nbx" secondAttribute="bottom" id="thL-lP-BzF"/>
+            </constraints>
+            <size key="customSize" width="245" height="142"/>
+            <connections>
+                <outlet property="ImgSliderPhoto" destination="bJ4-qf-JHd" id="00x-oT-jUC"/>
+            </connections>
+            <point key="canvasLocation" x="145.80152671755724" y="52.112676056338032"/>
+        </collectionViewCell>
+    </objects>
+</document>

@@ -1,0 +1,14 @@
+// Home
+"MyProfile" = "الملف الشخصي" ;
+"Editprofile" = "تعديل الملف الشخصي " ;
+"ChangePassword" = "تغيير الرقم السري" ;
+"attendance" = "الحضور" ;
+"Logout" = "تسجيل خروج" ;
+
+// Login
+"Login" = "تسجيل الدخول" ;
+"phonenumber" = "رقم الهاتف" ;
+"password" = "كلمه السر" ;
+"Log in" = "دخول" ;
+"NewUser" = "مستخدم جديد " ;
+"Signup" = "تسجيل" ;

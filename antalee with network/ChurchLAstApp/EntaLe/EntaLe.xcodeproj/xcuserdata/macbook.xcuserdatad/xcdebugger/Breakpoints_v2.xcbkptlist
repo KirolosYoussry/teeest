@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "A9014D80-A710-4DDD-9CB6-34671CAC5077"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "F1F989B5-94D1-42D2-A24A-04647E319DFE"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "EntaLe/CollectionCells/MainCollectionCell/MainCollectionCell.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "25"
+            endingLineNumber = "25"
+            landmarkName = "setImage(from:imageView:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "F1F989B5-94D1-42D2-A24A-04647E319DFE - 8bd8f372e14fdf16"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "EntaLe.MainCollectionCell.setImage(from: Swift.Optional&lt;Swift.String&gt;, imageView: __C.UIImageView) -&gt; ()"
+                  moduleName = "EntaLe"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/macbook/Desktop/antalee%20with%20network/ChurchLAstApp/EntaLe/EntaLe/CollectionCells/MainCollectionCell/MainCollectionCell.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "25"
+                  endingLineNumber = "25"
+                  offsetFromSymbolStart = "204">
+               </Location>
+               <Location
+                  uuid = "F1F989B5-94D1-42D2-A24A-04647E319DFE - 8bd8f372e14fdf16"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "EntaLe.MainCollectionCell.setImage(from: Swift.Optional&lt;Swift.String&gt;, imageView: __C.UIImageView) -&gt; ()"
+                  moduleName = "EntaLe"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/macbook/Desktop/antalee%20with%20network/ChurchLAstApp/EntaLe/EntaLe/CollectionCells/MainCollectionCell/MainCollectionCell.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "25"
+                  endingLineNumber = "25"
+                  offsetFromSymbolStart = "243">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MenuViewController" customModule="EntaLe" customModuleProvider="target">
+            <connections>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Fdp-nG-Uxc" userLabel="containerView">
+                    <rect key="frame" x="0.0" y="59" width="393" height="759"/>
+                    <subviews>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" alignment="top" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="LMz-bd-0pG">
+                            <rect key="frame" x="5" y="70" width="383" height="306.33333333333331"/>
+                            <subviews>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zBL-Wc-Mzr">
+                                    <rect key="frame" x="0.0" y="0.0" width="183" height="61.666666666666664"/>
+                                    <color key="tintColor" red="0.45098039215686275" green="0.25098039215686274" blue="0.14509803921568626" alpha="1" colorSpace="calibratedRGB"/>
+                                    <state key="normal" title="Button"/>
+                                    <buttonConfiguration key="configuration" style="plain" image="network" catalog="system" title="Change language"/>
+                                </button>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yRI-FQ-njI">
+                                    <rect key="frame" x="0.0" y="81.666666666666657" width="135.33333333333334" height="61.666666666666657"/>
+                                    <color key="tintColor" red="0.45098039220000002" green="0.25098039220000001" blue="0.1450980392" alpha="1" colorSpace="calibratedRGB"/>
+                                    <state key="normal" title="Button"/>
+                                    <buttonConfiguration key="configuration" style="plain" image="message.badge.rtl" catalog="system" title="Contact us"/>
+                                </button>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="i3k-xi-ZZM">
+                                    <rect key="frame" x="0.0" y="163.33333333333331" width="164.33333333333334" height="61.333333333333343"/>
+                                    <color key="tintColor" red="0.45098039220000002" green="0.25098039220000001" blue="0.1450980392" alpha="1" colorSpace="calibratedRGB"/>
+                                    <state key="normal" title="Button"/>
+                                    <buttonConfiguration key="configuration" style="plain" image="clock.arrow.circlepath" catalog="system" title="Recent activity"/>
+                                </button>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="s1n-e1-8yH">
+                                    <rect key="frame" x="0.0" y="244.66666666666666" width="137.66666666666666" height="61.666666666666657"/>
+                                    <color key="tintColor" red="0.45098039220000002" green="0.25098039220000001" blue="0.1450980392" alpha="1" colorSpace="calibratedRGB"/>
+                                    <state key="normal" title="Button"/>
+                                    <buttonConfiguration key="configuration" style="plain" image="book" catalog="system" title="Our history"/>
+                                </button>
+                            </subviews>
+                            <constraints>
+                                <constraint firstAttribute="width" secondItem="LMz-bd-0pG" secondAttribute="height" multiplier="75:60" id="xys-tV-0z0"/>
+                            </constraints>
+                        </stackView>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uPp-yN-pun">
+                            <rect key="frame" x="25.000000000000004" y="10" width="46.333333333333343" height="34.666666666666664"/>
+                            <constraints>
+                                <constraint firstAttribute="width" secondItem="uPp-yN-pun" secondAttribute="height" multiplier="47:35" id="XjU-1p-rkB"/>
+                                <constraint firstAttribute="width" secondItem="uPp-yN-pun" secondAttribute="height" multiplier="47:35" id="yD8-7p-Bet"/>
+                            </constraints>
+                            <color key="tintColor" red="0.45098039220000002" green="0.25098039220000001" blue="0.1450980392" alpha="1" colorSpace="calibratedRGB"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain" image="xmark" catalog="system"/>
+                            <connections>
+                                <action selector="CloseAction:" destination="-1" eventType="touchUpInside" id="8Go-xs-Tt8"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="LMz-bd-0pG" secondAttribute="trailing" constant="5" id="D5E-sb-XGW"/>
+                        <constraint firstItem="LMz-bd-0pG" firstAttribute="leading" secondItem="Fdp-nG-Uxc" secondAttribute="leading" constant="5" id="fHt-f8-WgA"/>
+                        <constraint firstItem="LMz-bd-0pG" firstAttribute="top" secondItem="Fdp-nG-Uxc" secondAttribute="top" constant="70" id="mdd-e4-pec"/>
+                        <constraint firstItem="uPp-yN-pun" firstAttribute="leading" secondItem="Fdp-nG-Uxc" secondAttribute="leading" constant="25" id="rZm-8B-e8g"/>
+                        <constraint firstItem="uPp-yN-pun" firstAttribute="top" secondItem="Fdp-nG-Uxc" secondAttribute="top" constant="10" id="wtf-sR-dlc"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="Fdp-nG-Uxc" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="Pd5-cn-rNl"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="Fdp-nG-Uxc" secondAttribute="bottom" id="V3J-om-55P"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="Fdp-nG-Uxc" secondAttribute="trailing" id="huV-Gf-peR"/>
+                <constraint firstItem="Fdp-nG-Uxc" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="nWA-Ax-hNh"/>
+            </constraints>
+            <point key="canvasLocation" x="139.69465648854961" y="19.718309859154932"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="book" catalog="system" width="128" height="99"/>
+        <image name="clock.arrow.circlepath" catalog="system" width="128" height="112"/>
+        <image name="message.badge.rtl" catalog="system" width="128" height="116"/>
+        <image name="network" catalog="system" width="128" height="123"/>
+        <image name="xmark" catalog="system" width="128" height="113"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
